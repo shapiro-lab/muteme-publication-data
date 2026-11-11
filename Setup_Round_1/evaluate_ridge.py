@@ -1,0 +1,159 @@
+from bol_tools import *
+import argparse
+from datetime import datetime
+
+import xgboost as xgb
+from sklearn.model_selection import train_test_split
+from sklearn.metrics import root_mean_squared_error
+
+from sklearn.linear_model import Ridge
+
+def main(input_mat, input_idx=[0,1,2,3,4,5,6,7], fitness_idx=[8], obs_var_idx=[9], output_path=None, try_sets=3000):
+    # load data matrix that is numpy array. 
+    dataset_mat = np.load(input_mat)
+    
+    # extract input features, fitness values, and observation variances using the provided indices
+    X = dataset_mat[:, input_idx]
+    y = dataset_mat[:, fitness_idx]
+    yvar = dataset_mat[:, obs_var_idx]
+
+    print(f"Loaded dataset with {X.shape[0]} samples and {X.shape[1]} input features.")
+    print(f"Fitness values shape: {y.shape}, Observation variances shape: {yvar.shape}")
+
+    # create sets of input features, fitness values, and observation variances for training the GP model while applying different transformations to the input features and fitness values
+
+    transformed_data_list = [("linear", "linear", X, y, yvar),
+                             
+                             ("log2", "linear", log2_transformation(X, offset=1e-3), y, yvar),
+
+                             ("linear", "log2", X, *log2_transform_y_and_var(y, yvar, offset=1e-3)),
+
+                             ("log2", "log2", log2_transformation(X, offset=1e-3), *log2_transform_y_and_var(y, yvar, offset=1e-3)),
+                ]
+
+    # parameter scan
+    param_grid =[1e-3, 1e-2, 1e-1, 1, 10, 100]
+
+    withold_high_values_summary_list = []
+    cross_validation_summary_list = []
+    
+    for X_tf_label, y_tf_label, X_tf, y_tf, yvar_tf in transformed_data_list:
+        for p_id, param in enumerate(param_grid):
+
+            # withold high_values, train on low, validate on high, and collect metrics
+            if y_tf_label == "log2":
+                cutoff = np.log2(1.0 + 1e-3)  # apply the same log2 transformation to the cutoff value
+            else:
+                cutoff = 1.0
+
+            high_mask = y_tf[:, 0] > cutoff
+            X_high = X_tf[high_mask, :]
+            y_high = y_tf[high_mask, :]
+            X_low = X_tf[~high_mask, :]
+            y_low = y_tf[~high_mask, :]
+
+            ridge = Ridge(alpha=param)
+            ridge.fit(X_low, y_low)
+
+            y_pred_train = ridge.predict(X_low)
+            y_pred_val = ridge.predict(X_high)
+            train_rho, _ = spearmanr(y_low, y_pred_train)
+            val_rho, _ = spearmanr(y_high, y_pred_val)
+
+            if np.isnan(train_rho):
+                train_rho = 0.0
+            if np.isnan(val_rho):
+                val_rho = 0.0
+
+            train_rmse = root_mean_squared_error(y_low, y_pred_train)
+            val_rmse = root_mean_squared_error(y_high, y_pred_val)
+            stats_dict = {
+                "p_id" : p_id,
+                "alpha": param,
+                "train_spearman": train_rho,
+                "train_rmse": train_rmse,
+                "val_spearman": val_rho,
+                "val_rmse": val_rmse,
+                "train_test_set": "withhold_high_values",
+                "input_user_transformation": X_tf_label,
+                "output_user_transformation": y_tf_label,
+            }
+        
+            withold_high_values_summary_list.append(stats_dict)
+
+
+            # now do K-fold cross-validation with the same parameters and transformations, but without withholding high values, and collect the mean and standard deviation of the metrics across folds
+            kf = KFold(n_splits=5, shuffle=True, random_state=42)
+
+            train_spearman_list = []
+            train_rmse_list = []
+            val_spearman_list = []
+            val_rmse_list = []
+
+            for train_index, val_index in kf.split(X_tf):
+                X_train, X_val = X_tf[train_index, :], X_tf[val_index, :]
+                y_train, y_val = y_tf[train_index, :], y_tf[val_index, :]
+
+                ridge = Ridge(alpha=param)
+                ridge.fit(X_train, y_train)
+
+                y_pred_train = ridge.predict(X_train)
+                y_pred_val = ridge.predict(X_val)
+                train_rho, _ = spearmanr(y_train, y_pred_train)
+                val_rho, _ = spearmanr(y_val, y_pred_val)
+
+                if np.isnan(train_rho):
+                    train_rho = 0.0
+                if np.isnan(val_rho):
+                    val_rho = 0.0
+
+                train_rmse = root_mean_squared_error(y_train, y_pred_train)
+                val_rmse = root_mean_squared_error(y_val, y_pred_val)
+
+                train_spearman_list.append(train_rho)
+                train_rmse_list.append(train_rmse)
+                val_spearman_list.append(val_rho)
+                val_rmse_list.append(val_rmse)
+            
+            stats_dict = {
+                "p_id" : p_id,
+                "alpha": param,
+                "train_spearman_mean": np.mean(train_spearman_list),
+                "train_spearman_std": np.std(train_spearman_list),
+                "train_rmse_mean": np.mean(train_rmse_list),
+                "train_rmse_std": np.std(train_rmse_list),
+                "val_spearman_mean": np.mean(val_spearman_list),
+                "val_spearman_std": np.std(val_spearman_list),
+                "val_rmse_mean": np.mean(val_rmse_list),
+                "val_rmse_std": np.std(val_rmse_list),
+                "train_test_set": "cross_validation",
+                "input_user_transformation": X_tf_label,
+                "output_user_transformation": y_tf_label,
+            }
+
+            cross_validation_summary_list.append(stats_dict)
+
+
+     # save the summary of results to a csv file
+    withhold_high_values_summary_df = pd.DataFrame(withold_high_values_summary_list)
+    cross_validation_summary_df = pd.DataFrame(cross_validation_summary_list)
+
+    # add the date and time to the final output file name 
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    withhold_high_values_summary_df.to_csv(f"{output_path}/withhold_high_values_summary_{timestamp}.csv", index=False)
+    cross_validation_summary_df.to_csv(f"{output_path}/cross_validation_summary_{timestamp}.csv", index=False)
+
+if __name__ == "__main__":
+    # argument parsing, want input dataframe and output path for acquisition values
+    
+
+    parser = argparse.ArgumentParser(description="Evaluating model architectures for GP model.")
+    parser.add_argument("--input_mat", type=str, required=True, help="Path to input matrix file.")
+    parser.add_argument("--output_path", type=str, required=True, help="Path to save acquisition values directory.")
+    parser.add_argument("--input_idx", type=int, nargs="+", default=[0,1,2,3,4,5,6,7], help="Indices of input features in the matrix.")
+    parser.add_argument("--fitness_idx", type=int, nargs="+", default=[8], help="Indices of fitness values in the matrix.")
+    parser.add_argument("--obs_var_idx", type=int, nargs="+", default=[9], help="Indices of observation variance values in the matrix.")
+    parser.add_argument("--try_sets", type=int, default=3000, help="Number of parameter sets to try.")
+    args = parser.parse_args()
+
+    main(args.input_mat, args.input_idx, args.fitness_idx, args.obs_var_idx, args.output_path, args.try_sets,)

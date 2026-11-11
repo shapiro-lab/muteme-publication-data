@@ -1,0 +1,42 @@
+Loaded dataset with 136 samples and 8 input features.
+Fitness values shape: (136, 1), Observation variances shape: (136, 1)
+Evaluating model with input transformation: linear and output transformation: linear and kernel: RBF
+15
+Evaluating model with input transformation: linear and output transformation: linear and kernel: Matern_2.5
+15
+CROSS-VALIDATION FOLD FAILED: X=linear, y=linear, kernel=Matern_2.5, error=All attempts to fit the model have failed.
+CROSS-VALIDATION FOLD FAILED: X=linear, y=linear, kernel=Matern_2.5, error=All attempts to fit the model have failed.
+Evaluating model with input transformation: linear and output transformation: linear and kernel: Matern_1.5
+15
+Evaluating model with input transformation: linear and output transformation: linear and kernel: Matern_0.5
+15
+CROSS-VALIDATION FOLD FAILED: X=linear, y=linear, kernel=Matern_0.5, error=All attempts to fit the model have failed.
+CROSS-VALIDATION FOLD FAILED: X=linear, y=linear, kernel=Matern_0.5, error=All attempts to fit the model have failed.
+CROSS-VALIDATION FOLD FAILED: X=linear, y=linear, kernel=Matern_0.5, error=All attempts to fit the model have failed.
+FULL MODEL FIT FAILED: X=linear, y=linear, kernel=Matern_0.5, error=All attempts to fit the model have failed.
+Evaluating model with input transformation: log2 and output transformation: linear and kernel: RBF
+15
+Evaluating model with input transformation: log2 and output transformation: linear and kernel: Matern_2.5
+15
+Evaluating model with input transformation: log2 and output transformation: linear and kernel: Matern_1.5
+15
+Evaluating model with input transformation: log2 and output transformation: linear and kernel: Matern_0.5
+15
+Evaluating model with input transformation: linear and output transformation: log2 and kernel: RBF
+15
+Evaluating model with input transformation: linear and output transformation: log2 and kernel: Matern_2.5
+15
+Evaluating model with input transformation: linear and output transformation: log2 and kernel: Matern_1.5
+15
+Evaluating model with input transformation: linear and output transformation: log2 and kernel: Matern_0.5
+15
+CROSS-VALIDATION FOLD FAILED: X=linear, y=log2, kernel=Matern_0.5, error=All attempts to fit the model have failed.
+CROSS-VALIDATION FOLD FAILED: X=linear, y=log2, kernel=Matern_0.5, error=All attempts to fit the model have failed.
+Evaluating model with input transformation: log2 and output transformation: log2 and kernel: RBF
+15
+Evaluating model with input transformation: log2 and output transformation: log2 and kernel: Matern_2.5
+15
+Evaluating model with input transformation: log2 and output transformation: log2 and kernel: Matern_1.5
+15
+Evaluating model with input transformation: log2 and output transformation: log2 and kernel: Matern_0.5
+15

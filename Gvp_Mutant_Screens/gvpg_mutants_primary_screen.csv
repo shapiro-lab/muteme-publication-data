@@ -1,0 +1,118 @@
+,gvp_ipynb,mutant_type,mut_str,library,96_plate,96_well,model_pub_name,model_category,in_final_model_set,semper_bb_norm_AUC_full_Bmode_normalized,model_original_name
+0,gvpg,Wild Type,WT,1,Plate 4,A4,Wild Type,Wild Type,False,0.7414460815443362,Wild Type
+1,gvpg,Wild Type,WT,1,Plate 4,B5,Wild Type,Wild Type,False,1.0117629854678216,Wild Type
+2,gvpg,Wild Type,WT,1,Plate 4,F7,Wild Type,Wild Type,False,1.2467909329878415,Wild Type
+3,gvpg,full,M11L,1,Plate 4,D6,esm-msa-1b ColabFold Combined MSA_2 full mask,MSA,False,0.8127926320452211,esm_msa1b_t12_100M_UR50S_gvpg_colabfold_combined_cov_25_1024_full_mask_marginal
+4,gvpg,full,M11L,1,Plate 4,D6,esm-msa-1b ColabFold Combined MSA_2 single mask,MSA,False,0.8127926320452211,esm_msa1b_t12_100M_UR50S_gvpg_colabfold_combined_cov_25_1024_single_mask_marginal
+5,gvpg,full,M11L,1,Plate 4,D6,esm-msa-1b ColabFold MGnify MSA_2 full mask,MSA,False,0.8127926320452211,esm_msa1b_t12_100M_UR50S_gvpg_colabfold_mgnify_cov_25_1024_full_mask_marginal
+6,gvpg,full,M11L,1,Plate 4,D6,esm-msa-1b ColabFold MGnify MSA_2 single mask,MSA,False,0.8127926320452211,esm_msa1b_t12_100M_UR50S_gvpg_colabfold_mgnify_cov_25_1024_single_mask_marginal
+7,gvpg,full,M11L,1,Plate 4,D6,esm-msa-1b ColabFold UniRef MSA_2 full mask,MSA,False,0.8127926320452211,esm_msa1b_t12_100M_UR50S_gvpg_colabfold_uniref_cov_25_1024_full_mask_marginal
+8,gvpg,full,M11L,1,Plate 4,D6,esm-msa-1b ColabFold UniRef MSA_2 single mask,MSA,False,0.8127926320452211,esm_msa1b_t12_100M_UR50S_gvpg_colabfold_uniref_cov_25_1024_single_mask_marginal
+9,gvpg,full,M11L,1,Plate 4,D6,esm-msa-1b OMG MSA_2 full mask,MSA,False,0.8127926320452211,esm_msa1b_t12_100M_UR50S_gvpg_omg_cov_50_1024_full_mask_marginal
+10,gvpg,full,M11L,1,Plate 4,D6,esm-msa-1b OMG MSA_2 single mask,MSA,True,0.8127926320452211,esm_msa1b_t12_100M_UR50S_gvpg_omg_cov_50_1024_single_mask_marginal
+11,gvpg,full,M11L,1,Plate 4,D6,esm-msa-1b UniRef+NR MSA_2 full mask,MSA,False,0.8127926320452211,esm_msa1b_t12_100M_UR50S_gvpg_uniref_nr_cov_50_1024_full_mask_marginal
+12,gvpg,full,M11L,1,Plate 4,D6,esm-msa-1b UniRef+NR MSA_2 single mask,MSA,True,0.8127926320452211,esm_msa1b_t12_100M_UR50S_gvpg_uniref_nr_cov_50_1024_single_mask_marginal
+13,gvpg,full,M11L,1,Plate 4,D6,gLM2 no mask,MLM,True,0.8127926320452211,glm2_650m_wt_marginal
+14,gvpg,full,M11L,1,Plate 4,D6,LigandMPNN,Structure,False,0.8127926320452211,ligand_mpnn_fold_gvpg_1mer_model_4_0001_marginal
+15,gvpg,full,M11L,1,Plate 4,D6,ProGen2,AR,True,0.8127926320452211,progen2_ll_mean_wt_marginal
+16,gvpg,full,M11L,1,Plate 4,D6,ProteinMPNN,Structure,True,0.8127926320452211,protein_mpnn_monomer_fold_gvpg_1mer_model_4_0001_marginal
+17,gvpg,full,M11L,1,Plate 4,D6,ProteinMPNN logit difference,Structure,False,0.8127926320452211,protein_mpnn_logit_difference
+18,gvpg,full,M11L,1,Plate 4,D6,Rosetta cartesian_ddG,Structure,True,0.8127926320452211,neg_ddg
+19,gvpg,full,M11L,1,Plate 4,D6,Tranception ColabFold Combined MSA,MSA + AR,False,0.8127926320452211,gvpg_colabfold_combined_Tranception_Large_retrieval_0.6_substitutions_avg_score
+20,gvpg,full,M11L,1,Plate 4,D6,Tranception ColabFold MGnify MSA,MSA + AR,False,0.8127926320452211,gvpg_colabfold_mgnify_Tranception_Large_retrieval_0.6_substitutions_avg_score
+21,gvpg,full,M11L,1,Plate 4,D6,Tranception ColabFold UniRef MSA,MSA + AR,False,0.8127926320452211,gvpg_colabfold_uniref_Tranception_Large_retrieval_0.6_substitutions_avg_score
+22,gvpg,full,M11L,1,Plate 4,D6,Tranception OMG MSA,MSA + AR,True,0.8127926320452211,gvpg_omg_Tranception_Large_retrieval_0.6_substitutions_avg_score
+23,gvpg,full,M11L,1,Plate 4,D6,Tranception UniRef+NR MSA,MSA + AR,True,0.8127926320452211,gvpg_uniref_nr_Tranception_Large_retrieval_0.6_substitutions_avg_score
+24,gvpg,full,M11L,1,Plate 4,D6,Tranception ColabFold Combined MSA_2,MSA + AR,False,0.8127926320452211,gvpg_colabfold_combined_cov_25_1024_Tranception_Large_retrieval_0.6_substitutions_avg_score
+25,gvpg,full,M11L,1,Plate 4,D6,Tranception ColabFold MGnify MSA_2,MSA + AR,False,0.8127926320452211,gvpg_colabfold_mgnify_cov_25_1024_Tranception_Large_retrieval_0.6_substitutions_avg_score
+26,gvpg,full,M11L,1,Plate 4,D6,Tranception ColabFold UniRef MSA_2,MSA + AR,False,0.8127926320452211,gvpg_colabfold_uniref_cov_25_1024_Tranception_Large_retrieval_0.6_substitutions_avg_score
+27,gvpg,full,M11L,1,Plate 4,D6,Tranception OMG MSA_2,MSA + AR,False,0.8127926320452211,gvpg_omg_cov_50_1024_Tranception_Large_retrieval_0.6_substitutions_avg_score
+28,gvpg,full,M11L,1,Plate 4,D6,Tranception UniRef+NR MSA_2,MSA + AR,False,0.8127926320452211,gvpg_uniref_nr_cov_50_1024_Tranception_Large_retrieval_0.6_substitutions_avg_score
+29,gvpg,full,M11L,1,Plate 4,D6,Tranception (w/o retrieval),AR,True,0.8127926320452211,gvpg_uniref_nr_cov_50_1024_Tranception_Large_no_retrieval_substitutions_avg_score
+30,gvpg,full,M11L,1,Plate 4,D6,Rank Order Position,Ensembled,False,0.8127926320452211,consensus_top_ranked
+31,gvpg,full,M11L,1,Plate 4,D6,Rank Order Global,Ensembled,False,0.8127926320452211,global_consensus_top_ranked
+32,gvpg,full,M11L,1,Plate 4,D6,Mean,Ensembled,False,0.8127926320452211,statistic_mean
+33,gvpg,full,M11L,1,Plate 4,D6,UCB (CI),Ensembled,False,0.8127926320452211,statistic_ucb_ci
+34,gvpg,full,M11L,1,Plate 4,D6,LCB (CI),Ensembled,False,0.8127926320452211,statistic_lcb_ci
+35,gvpg,full,M11L,1,Plate 4,D6,UCB (Bandit),Ensembled,False,0.8127926320452211,statistic_ucb_bandit
+36,gvpg,full,M11L,1,Plate 4,D6,LCB (Bandit),Ensembled,False,0.8127926320452211,statistic_lcb_bandit
+37,gvpg,full,M11L,1,Plate 4,D6,Rational Design,Rational,False,0.8127926320452211,all_leucine
+38,gvpg,full,M11L,1,Plate 4,D12,esm-msa-1b ColabFold Combined MSA_2 full mask,MSA,False,0.8638731746387842,esm_msa1b_t12_100M_UR50S_gvpg_colabfold_combined_cov_25_1024_full_mask_marginal
+39,gvpg,full,M11L,1,Plate 4,D12,esm-msa-1b ColabFold Combined MSA_2 single mask,MSA,False,0.8638731746387842,esm_msa1b_t12_100M_UR50S_gvpg_colabfold_combined_cov_25_1024_single_mask_marginal
+40,gvpg,full,M11L,1,Plate 4,D12,esm-msa-1b ColabFold MGnify MSA_2 full mask,MSA,False,0.8638731746387842,esm_msa1b_t12_100M_UR50S_gvpg_colabfold_mgnify_cov_25_1024_full_mask_marginal
+41,gvpg,full,M11L,1,Plate 4,D12,esm-msa-1b ColabFold MGnify MSA_2 single mask,MSA,False,0.8638731746387842,esm_msa1b_t12_100M_UR50S_gvpg_colabfold_mgnify_cov_25_1024_single_mask_marginal
+42,gvpg,full,M11L,1,Plate 4,D12,esm-msa-1b ColabFold UniRef MSA_2 full mask,MSA,False,0.8638731746387842,esm_msa1b_t12_100M_UR50S_gvpg_colabfold_uniref_cov_25_1024_full_mask_marginal
+43,gvpg,full,M11L,1,Plate 4,D12,esm-msa-1b ColabFold UniRef MSA_2 single mask,MSA,False,0.8638731746387842,esm_msa1b_t12_100M_UR50S_gvpg_colabfold_uniref_cov_25_1024_single_mask_marginal
+44,gvpg,full,M11L,1,Plate 4,D12,esm-msa-1b OMG MSA_2 full mask,MSA,False,0.8638731746387842,esm_msa1b_t12_100M_UR50S_gvpg_omg_cov_50_1024_full_mask_marginal
+45,gvpg,full,M11L,1,Plate 4,D12,esm-msa-1b OMG MSA_2 single mask,MSA,True,0.8638731746387842,esm_msa1b_t12_100M_UR50S_gvpg_omg_cov_50_1024_single_mask_marginal
+46,gvpg,full,M11L,1,Plate 4,D12,esm-msa-1b UniRef+NR MSA_2 full mask,MSA,False,0.8638731746387842,esm_msa1b_t12_100M_UR50S_gvpg_uniref_nr_cov_50_1024_full_mask_marginal
+47,gvpg,full,M11L,1,Plate 4,D12,esm-msa-1b UniRef+NR MSA_2 single mask,MSA,True,0.8638731746387842,esm_msa1b_t12_100M_UR50S_gvpg_uniref_nr_cov_50_1024_single_mask_marginal
+48,gvpg,full,M11L,1,Plate 4,D12,gLM2 no mask,MLM,True,0.8638731746387842,glm2_650m_wt_marginal
+49,gvpg,full,M11L,1,Plate 4,D12,LigandMPNN,Structure,False,0.8638731746387842,ligand_mpnn_fold_gvpg_1mer_model_4_0001_marginal
+50,gvpg,full,M11L,1,Plate 4,D12,ProGen2,AR,True,0.8638731746387842,progen2_ll_mean_wt_marginal
+51,gvpg,full,M11L,1,Plate 4,D12,ProteinMPNN,Structure,True,0.8638731746387842,protein_mpnn_monomer_fold_gvpg_1mer_model_4_0001_marginal
+52,gvpg,full,M11L,1,Plate 4,D12,ProteinMPNN logit difference,Structure,False,0.8638731746387842,protein_mpnn_logit_difference
+53,gvpg,full,M11L,1,Plate 4,D12,Rosetta cartesian_ddG,Structure,True,0.8638731746387842,neg_ddg
+54,gvpg,full,M11L,1,Plate 4,D12,Tranception ColabFold Combined MSA,MSA + AR,False,0.8638731746387842,gvpg_colabfold_combined_Tranception_Large_retrieval_0.6_substitutions_avg_score
+55,gvpg,full,M11L,1,Plate 4,D12,Tranception ColabFold MGnify MSA,MSA + AR,False,0.8638731746387842,gvpg_colabfold_mgnify_Tranception_Large_retrieval_0.6_substitutions_avg_score
+56,gvpg,full,M11L,1,Plate 4,D12,Tranception ColabFold UniRef MSA,MSA + AR,False,0.8638731746387842,gvpg_colabfold_uniref_Tranception_Large_retrieval_0.6_substitutions_avg_score
+57,gvpg,full,M11L,1,Plate 4,D12,Tranception OMG MSA,MSA + AR,True,0.8638731746387842,gvpg_omg_Tranception_Large_retrieval_0.6_substitutions_avg_score
+58,gvpg,full,M11L,1,Plate 4,D12,Tranception UniRef+NR MSA,MSA + AR,True,0.8638731746387842,gvpg_uniref_nr_Tranception_Large_retrieval_0.6_substitutions_avg_score
+59,gvpg,full,M11L,1,Plate 4,D12,Tranception ColabFold Combined MSA_2,MSA + AR,False,0.8638731746387842,gvpg_colabfold_combined_cov_25_1024_Tranception_Large_retrieval_0.6_substitutions_avg_score
+60,gvpg,full,M11L,1,Plate 4,D12,Tranception ColabFold MGnify MSA_2,MSA + AR,False,0.8638731746387842,gvpg_colabfold_mgnify_cov_25_1024_Tranception_Large_retrieval_0.6_substitutions_avg_score
+61,gvpg,full,M11L,1,Plate 4,D12,Tranception ColabFold UniRef MSA_2,MSA + AR,False,0.8638731746387842,gvpg_colabfold_uniref_cov_25_1024_Tranception_Large_retrieval_0.6_substitutions_avg_score
+62,gvpg,full,M11L,1,Plate 4,D12,Tranception OMG MSA_2,MSA + AR,False,0.8638731746387842,gvpg_omg_cov_50_1024_Tranception_Large_retrieval_0.6_substitutions_avg_score
+63,gvpg,full,M11L,1,Plate 4,D12,Tranception UniRef+NR MSA_2,MSA + AR,False,0.8638731746387842,gvpg_uniref_nr_cov_50_1024_Tranception_Large_retrieval_0.6_substitutions_avg_score
+64,gvpg,full,M11L,1,Plate 4,D12,Tranception (w/o retrieval),AR,True,0.8638731746387842,gvpg_uniref_nr_cov_50_1024_Tranception_Large_no_retrieval_substitutions_avg_score
+65,gvpg,full,M11L,1,Plate 4,D12,Rank Order Position,Ensembled,False,0.8638731746387842,consensus_top_ranked
+66,gvpg,full,M11L,1,Plate 4,D12,Rank Order Global,Ensembled,False,0.8638731746387842,global_consensus_top_ranked
+67,gvpg,full,M11L,1,Plate 4,D12,Mean,Ensembled,False,0.8638731746387842,statistic_mean
+68,gvpg,full,M11L,1,Plate 4,D12,UCB (CI),Ensembled,False,0.8638731746387842,statistic_ucb_ci
+69,gvpg,full,M11L,1,Plate 4,D12,LCB (CI),Ensembled,False,0.8638731746387842,statistic_lcb_ci
+70,gvpg,full,M11L,1,Plate 4,D12,UCB (Bandit),Ensembled,False,0.8638731746387842,statistic_ucb_bandit
+71,gvpg,full,M11L,1,Plate 4,D12,LCB (Bandit),Ensembled,False,0.8638731746387842,statistic_lcb_bandit
+72,gvpg,full,M11L,1,Plate 4,D12,Rational Design,Rational,False,0.8638731746387842,all_leucine
+73,gvpg,full,M11L,1,Plate 4,E4,esm-msa-1b ColabFold Combined MSA_2 full mask,MSA,False,1.0747726223799112,esm_msa1b_t12_100M_UR50S_gvpg_colabfold_combined_cov_25_1024_full_mask_marginal
+74,gvpg,full,M11L,1,Plate 4,E4,esm-msa-1b ColabFold Combined MSA_2 single mask,MSA,False,1.0747726223799112,esm_msa1b_t12_100M_UR50S_gvpg_colabfold_combined_cov_25_1024_single_mask_marginal
+75,gvpg,full,M11L,1,Plate 4,E4,esm-msa-1b ColabFold MGnify MSA_2 full mask,MSA,False,1.0747726223799112,esm_msa1b_t12_100M_UR50S_gvpg_colabfold_mgnify_cov_25_1024_full_mask_marginal
+76,gvpg,full,M11L,1,Plate 4,E4,esm-msa-1b ColabFold MGnify MSA_2 single mask,MSA,False,1.0747726223799112,esm_msa1b_t12_100M_UR50S_gvpg_colabfold_mgnify_cov_25_1024_single_mask_marginal
+77,gvpg,full,M11L,1,Plate 4,E4,esm-msa-1b ColabFold UniRef MSA_2 full mask,MSA,False,1.0747726223799112,esm_msa1b_t12_100M_UR50S_gvpg_colabfold_uniref_cov_25_1024_full_mask_marginal
+78,gvpg,full,M11L,1,Plate 4,E4,esm-msa-1b ColabFold UniRef MSA_2 single mask,MSA,False,1.0747726223799112,esm_msa1b_t12_100M_UR50S_gvpg_colabfold_uniref_cov_25_1024_single_mask_marginal
+79,gvpg,full,M11L,1,Plate 4,E4,esm-msa-1b OMG MSA_2 full mask,MSA,False,1.0747726223799112,esm_msa1b_t12_100M_UR50S_gvpg_omg_cov_50_1024_full_mask_marginal
+80,gvpg,full,M11L,1,Plate 4,E4,esm-msa-1b OMG MSA_2 single mask,MSA,True,1.0747726223799112,esm_msa1b_t12_100M_UR50S_gvpg_omg_cov_50_1024_single_mask_marginal
+81,gvpg,full,M11L,1,Plate 4,E4,esm-msa-1b UniRef+NR MSA_2 full mask,MSA,False,1.0747726223799112,esm_msa1b_t12_100M_UR50S_gvpg_uniref_nr_cov_50_1024_full_mask_marginal
+82,gvpg,full,M11L,1,Plate 4,E4,esm-msa-1b UniRef+NR MSA_2 single mask,MSA,True,1.0747726223799112,esm_msa1b_t12_100M_UR50S_gvpg_uniref_nr_cov_50_1024_single_mask_marginal
+83,gvpg,full,M11L,1,Plate 4,E4,gLM2 no mask,MLM,True,1.0747726223799112,glm2_650m_wt_marginal
+84,gvpg,full,M11L,1,Plate 4,E4,LigandMPNN,Structure,False,1.0747726223799112,ligand_mpnn_fold_gvpg_1mer_model_4_0001_marginal
+85,gvpg,full,M11L,1,Plate 4,E4,ProGen2,AR,True,1.0747726223799112,progen2_ll_mean_wt_marginal
+86,gvpg,full,M11L,1,Plate 4,E4,ProteinMPNN,Structure,True,1.0747726223799112,protein_mpnn_monomer_fold_gvpg_1mer_model_4_0001_marginal
+87,gvpg,full,M11L,1,Plate 4,E4,ProteinMPNN logit difference,Structure,False,1.0747726223799112,protein_mpnn_logit_difference
+88,gvpg,full,M11L,1,Plate 4,E4,Rosetta cartesian_ddG,Structure,True,1.0747726223799112,neg_ddg
+89,gvpg,full,M11L,1,Plate 4,E4,Tranception ColabFold Combined MSA,MSA + AR,False,1.0747726223799112,gvpg_colabfold_combined_Tranception_Large_retrieval_0.6_substitutions_avg_score
+90,gvpg,full,M11L,1,Plate 4,E4,Tranception ColabFold MGnify MSA,MSA + AR,False,1.0747726223799112,gvpg_colabfold_mgnify_Tranception_Large_retrieval_0.6_substitutions_avg_score
+91,gvpg,full,M11L,1,Plate 4,E4,Tranception ColabFold UniRef MSA,MSA + AR,False,1.0747726223799112,gvpg_colabfold_uniref_Tranception_Large_retrieval_0.6_substitutions_avg_score
+92,gvpg,full,M11L,1,Plate 4,E4,Tranception OMG MSA,MSA + AR,True,1.0747726223799112,gvpg_omg_Tranception_Large_retrieval_0.6_substitutions_avg_score
+93,gvpg,full,M11L,1,Plate 4,E4,Tranception UniRef+NR MSA,MSA + AR,True,1.0747726223799112,gvpg_uniref_nr_Tranception_Large_retrieval_0.6_substitutions_avg_score
+94,gvpg,full,M11L,1,Plate 4,E4,Tranception ColabFold Combined MSA_2,MSA + AR,False,1.0747726223799112,gvpg_colabfold_combined_cov_25_1024_Tranception_Large_retrieval_0.6_substitutions_avg_score
+95,gvpg,full,M11L,1,Plate 4,E4,Tranception ColabFold MGnify MSA_2,MSA + AR,False,1.0747726223799112,gvpg_colabfold_mgnify_cov_25_1024_Tranception_Large_retrieval_0.6_substitutions_avg_score
+96,gvpg,full,M11L,1,Plate 4,E4,Tranception ColabFold UniRef MSA_2,MSA + AR,False,1.0747726223799112,gvpg_colabfold_uniref_cov_25_1024_Tranception_Large_retrieval_0.6_substitutions_avg_score
+97,gvpg,full,M11L,1,Plate 4,E4,Tranception OMG MSA_2,MSA + AR,False,1.0747726223799112,gvpg_omg_cov_50_1024_Tranception_Large_retrieval_0.6_substitutions_avg_score
+98,gvpg,full,M11L,1,Plate 4,E4,Tranception UniRef+NR MSA_2,MSA + AR,False,1.0747726223799112,gvpg_uniref_nr_cov_50_1024_Tranception_Large_retrieval_0.6_substitutions_avg_score
+99,gvpg,full,M11L,1,Plate 4,E4,Tranception (w/o retrieval),AR,True,1.0747726223799112,gvpg_uniref_nr_cov_50_1024_Tranception_Large_no_retrieval_substitutions_avg_score
+100,gvpg,full,M11L,1,Plate 4,E4,Rank Order Position,Ensembled,False,1.0747726223799112,consensus_top_ranked
+101,gvpg,full,M11L,1,Plate 4,E4,Rank Order Global,Ensembled,False,1.0747726223799112,global_consensus_top_ranked
+102,gvpg,full,M11L,1,Plate 4,E4,Mean,Ensembled,False,1.0747726223799112,statistic_mean
+103,gvpg,full,M11L,1,Plate 4,E4,UCB (CI),Ensembled,False,1.0747726223799112,statistic_ucb_ci
+104,gvpg,full,M11L,1,Plate 4,E4,LCB (CI),Ensembled,False,1.0747726223799112,statistic_lcb_ci
+105,gvpg,full,M11L,1,Plate 4,E4,UCB (Bandit),Ensembled,False,1.0747726223799112,statistic_ucb_bandit
+106,gvpg,full,M11L,1,Plate 4,E4,LCB (Bandit),Ensembled,False,1.0747726223799112,statistic_lcb_bandit
+107,gvpg,full,M11L,1,Plate 4,E4,Rational Design,Rational,False,1.0747726223799112,all_leucine
+108,gvpg,full,M11T,1,Plate 4,D11,esm c single mask,MLM,True,0.8977490068043552,esmc_600m_single_mask_marginal
+109,gvpg,full,M11T,1,Plate 4,D11,esm c no mask,MLM,False,0.8977490068043552,esmc_600m_wt_marginal
+110,gvpg,full,M11T,1,Plate 4,E11,esm c single mask,MLM,True,0.9190965508943258,esmc_600m_single_mask_marginal
+111,gvpg,full,M11T,1,Plate 4,E11,esm c no mask,MLM,False,0.9190965508943258,esmc_600m_wt_marginal
+112,gvpg,full,M11T,1,Plate 4,F5,esm c single mask,MLM,True,1.4319110021762842,esmc_600m_single_mask_marginal
+113,gvpg,full,M11T,1,Plate 4,F5,esm c no mask,MLM,False,1.4319110021762842,esmc_600m_wt_marginal
+114,gvpg,full,M11I,1,Plate 4,G11,ProteinMPNN-ddG,Structure,True,1.0943697123691971,protein_mpnn_logit_difference_ddg
+115,gvpg,full,M11I,1,Plate 4,G4,ProteinMPNN-ddG,Structure,True,1.238351454126518,protein_mpnn_logit_difference_ddg
+116,gvpg,full,M11I,1,Plate 4,H12,ProteinMPNN-ddG,Structure,True,1.0539932154729672,protein_mpnn_logit_difference_ddg

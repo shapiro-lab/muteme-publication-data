@@ -1,0 +1,141 @@
+,gvp_ipynb,mutant_type,mut_str,library,96_plate,96_well,model_pub_name,model_category,in_final_model_set,semper_bb_norm_AUC_full_Bmode_normalized,model_original_name
+0,gvpf,single,M90L,1.0,Plate 1,A8,Single Mutant,Single Mutant,False,0.8273559176242152,
+1,gvpf,single,M90L,1.0,Plate 2,B9,Single Mutant,Single Mutant,False,1.1732733199766272,
+2,gvpf,single,M90L,1.0,Plate 3,C1,Single Mutant,Single Mutant,False,1.2372384459359251,
+3,gvpf,single,M130L,1.0,Plate 1,A12,Single Mutant,Single Mutant,False,0.7657770851944253,
+4,gvpf,single,M130L,1.0,Plate 3,E6,Single Mutant,Single Mutant,False,1.176813446429576,
+5,gvpf,single,M130L,1.0,Plate 2,G2,Single Mutant,Single Mutant,False,0.2827470256453818,
+6,gvpf,single,M192L,1.0,Plate 2,A12,Single Mutant,Single Mutant,False,0.9518055850428684,
+7,gvpf,single,M192L,1.0,Plate 3,D6,Single Mutant,Single Mutant,False,0.8951683621158416,
+8,gvpf,single,M192L,1.0,Plate 1,E9,Single Mutant,Single Mutant,False,0.8579422493385732,
+9,gvpf,single,M150K,1.0,Plate 1,A5,Single Mutant,Single Mutant,False,0.513347516493665,
+10,gvpf,single,M150K,1.0,Plate 3,B1,Single Mutant,Single Mutant,False,0.9236434570087958,
+11,gvpf,single,M150K,1.0,Plate 2,G12,Single Mutant,Single Mutant,False,0.5623923160728286,
+12,gvpf,single,M196V,1.0,Plate 3,A1,Single Mutant,Single Mutant,False,0.1335559182838623,
+13,gvpf,single,M196V,1.0,Plate 1,E4,Single Mutant,Single Mutant,False,0.4153225076808876,
+14,gvpf,single,M196V,1.0,Plate 2,F4,Single Mutant,Single Mutant,False,0.3728358449394763,
+15,gvpf,single,M192I,1.0,Plate 3,A5,Single Mutant,Single Mutant,False,1.0884411951944393,
+16,gvpf,single,M192I,1.0,Plate 2,C1,Single Mutant,Single Mutant,False,1.1831060641559177,
+17,gvpf,single,M192I,1.0,Plate 1,D1,Single Mutant,Single Mutant,False,0.7771816847275901,
+18,gvpf,single,M67L,1.0,Plate 1,B9,Single Mutant,Single Mutant,False,0.1318867419560728,
+19,gvpf,single,M67L,1.0,Plate 2,D8,Single Mutant,Single Mutant,False,0.1456326413694767,
+20,gvpf,single,M67L,1.0,Plate 3,E3,Single Mutant,Single Mutant,False,0.193442794896037,
+21,gvpf,single,M143F,1.0,Plate 1,B3,Single Mutant,Single Mutant,False,0.5879981433729753,
+22,gvpf,single,M143F,1.0,Plate 2,C8,Single Mutant,Single Mutant,False,0.7741212301706184,
+23,gvpf,single,M143F,1.0,Plate 3,H11,Single Mutant,Single Mutant,False,1.016772714380452,
+24,gvpf,single,M130I,1.0,Plate 3,B6,Single Mutant,Single Mutant,False,1.193481514663712,
+25,gvpf,single,M130I,1.0,Plate 2,D11,Single Mutant,Single Mutant,False,0.9718236932207156,
+26,gvpf,single,M130I,1.0,Plate 1,G9,Single Mutant,Single Mutant,False,1.0515206832431483,
+27,gvpf,single,M150L,1.0,Plate 3,B10,Single Mutant,Single Mutant,False,1.063303795774845,
+28,gvpf,single,M150L,1.0,Plate 1,D4,Single Mutant,Single Mutant,False,0.8733921474430724,
+29,gvpf,single,M150L,1.0,Plate 2,G4,Single Mutant,Single Mutant,False,0.891109525628217,
+30,gvpf,single,M129V,1.0,Plate 1,C7,Single Mutant,Single Mutant,False,0.6550005751009969,
+31,gvpf,single,M129V,1.0,Plate 3,D3,Single Mutant,Single Mutant,False,1.1021184953472838,
+32,gvpf,single,M129V,1.0,Plate 2,H2,Single Mutant,Single Mutant,False,0.1158189885938268,
+33,gvpf,single,M67I,1.0,Plate 1,C3,Single Mutant,Single Mutant,False,0.4158392452786847,
+34,gvpf,single,M67I,1.0,Plate 3,D12,Single Mutant,Single Mutant,False,0.4022833339680641,
+35,gvpf,single,M67I,1.0,Plate 2,E11,Single Mutant,Single Mutant,False,0.3398222913808543,
+36,gvpf,single,M129I,1.0,Plate 1,D7,Single Mutant,Single Mutant,False,0.7767628646135822,
+37,gvpf,single,M129I,1.0,Plate 2,E8,Single Mutant,Single Mutant,False,1.071708157969945,
+38,gvpf,single,M129I,1.0,Plate 3,G5,Single Mutant,Single Mutant,False,0.8962831447448235,
+39,gvpf,single,M196L,1.0,Plate 2,D2,Single Mutant,Single Mutant,False,0.5313578780589384,
+40,gvpf,single,M196L,1.0,Plate 3,E8,Single Mutant,Single Mutant,False,0.6162043595086986,
+41,gvpf,single,M196L,1.0,Plate 1,G8,Single Mutant,Single Mutant,False,0.4295581478706873,
+42,gvpf,single,M90I,1.0,Plate 2,E10,Single Mutant,Single Mutant,False,1.3638338324712511,
+43,gvpf,single,M90I,1.0,Plate 1,F10,Single Mutant,Single Mutant,False,1.0763220268835518,
+44,gvpf,single,M90I,1.0,Plate 3,H10,Single Mutant,Single Mutant,False,0.8790516579871929,
+45,gvpf,single,M143L,1.0,Plate 2,G8,Single Mutant,Single Mutant,False,0.8872216598434193,
+46,gvpf,single,M143L,1.0,Plate 1,G3,Single Mutant,Single Mutant,False,0.7803114192943891,
+47,gvpf,single,M143L,1.0,Plate 3,G8,Single Mutant,Single Mutant,False,1.2146939863168695,
+48,gvpf,full,M67A_M90E_M129L_M130L_M143L_M150A_M192L_M196L,1.0,Plate 1,A9,ProGen2,AR,True,0.076137013342565,progen2_ll_mean_wt_marginal
+49,gvpf,full,M67A_M90E_M129L_M130L_M143L_M150A_M192L_M196L,1.0,Plate 2,A2,ProGen2,AR,True,0.0852066610350264,progen2_ll_mean_wt_marginal
+50,gvpf,full,M67A_M90E_M129L_M130L_M143L_M150A_M192L_M196L,1.0,Plate 3,C8,ProGen2,AR,True,0.0908309833069696,progen2_ll_mean_wt_marginal
+51,gvpf,full,M67I_M90I_M129L_M130L_M143L_M150I_M192L_M196I,1.0,Plate 2,A9,esm-msa-1b ColabFold MGnify MSA full mask,MSA,False,0.0920590685385332,esm_msa1b_t12_100M_UR50S_gvpf_colabfold_mgnify_full_mask_marginal
+52,gvpf,full,M67I_M90I_M129L_M130L_M143L_M150I_M192L_M196I,1.0,Plate 2,A9,esm-msa-1b ColabFold MGnify MSA single mask,MSA,False,0.0920590685385332,esm_msa1b_t12_100M_UR50S_gvpf_colabfold_mgnify_single_mask_marginal
+53,gvpf,full,M67I_M90I_M129L_M130L_M143L_M150I_M192L_M196I,1.0,Plate 1,C2,esm-msa-1b ColabFold MGnify MSA full mask,MSA,False,0.0976556079598543,esm_msa1b_t12_100M_UR50S_gvpf_colabfold_mgnify_full_mask_marginal
+54,gvpf,full,M67I_M90I_M129L_M130L_M143L_M150I_M192L_M196I,1.0,Plate 1,C2,esm-msa-1b ColabFold MGnify MSA single mask,MSA,False,0.0976556079598543,esm_msa1b_t12_100M_UR50S_gvpf_colabfold_mgnify_single_mask_marginal
+55,gvpf,full,M67I_M90I_M129L_M130L_M143L_M150I_M192L_M196I,1.0,Plate 3,D11,esm-msa-1b ColabFold MGnify MSA full mask,MSA,False,0.101305733015197,esm_msa1b_t12_100M_UR50S_gvpf_colabfold_mgnify_full_mask_marginal
+56,gvpf,full,M67I_M90I_M129L_M130L_M143L_M150I_M192L_M196I,1.0,Plate 3,D11,esm-msa-1b ColabFold MGnify MSA single mask,MSA,False,0.101305733015197,esm_msa1b_t12_100M_UR50S_gvpf_colabfold_mgnify_single_mask_marginal
+57,gvpf,full,M67L_M90L_M129L_M130L_M143L_M150L_M192L_M196L,1.0,Plate 2,A1,esm-msa-1b UniRef+NR MSA_2 full mask,MSA,False,0.1009767264857451,esm_msa1b_t12_100M_UR50S_gvpf_uniref_nr_cov_75_1024_full_mask_marginal
+58,gvpf,full,M67L_M90L_M129L_M130L_M143L_M150L_M192L_M196L,1.0,Plate 2,A1,esm-msa-1b UniRef+NR MSA_2 single mask,MSA,True,0.1009767264857451,esm_msa1b_t12_100M_UR50S_gvpf_uniref_nr_cov_75_1024_single_mask_marginal
+59,gvpf,full,M67L_M90L_M129L_M130L_M143L_M150L_M192L_M196L,1.0,Plate 2,A1,gLM2 no mask,MLM,True,0.1009767264857451,glm2_650m_wt_marginal
+60,gvpf,full,M67L_M90L_M129L_M130L_M143L_M150L_M192L_M196L,1.0,Plate 2,A1,Rank Order Global,Ensembled,False,0.1009767264857451,global_consensus_top_ranked
+61,gvpf,full,M67L_M90L_M129L_M130L_M143L_M150L_M192L_M196L,1.0,Plate 2,A1,Rational Design,Rational,False,0.1009767264857451,all_leucine
+62,gvpf,full,M67L_M90L_M129L_M130L_M143L_M150L_M192L_M196L,1.0,Plate 1,B1,esm-msa-1b UniRef+NR MSA_2 full mask,MSA,False,0.0754005884275441,esm_msa1b_t12_100M_UR50S_gvpf_uniref_nr_cov_75_1024_full_mask_marginal
+63,gvpf,full,M67L_M90L_M129L_M130L_M143L_M150L_M192L_M196L,1.0,Plate 1,B1,esm-msa-1b UniRef+NR MSA_2 single mask,MSA,True,0.0754005884275441,esm_msa1b_t12_100M_UR50S_gvpf_uniref_nr_cov_75_1024_single_mask_marginal
+64,gvpf,full,M67L_M90L_M129L_M130L_M143L_M150L_M192L_M196L,1.0,Plate 1,B1,gLM2 no mask,MLM,True,0.0754005884275441,glm2_650m_wt_marginal
+65,gvpf,full,M67L_M90L_M129L_M130L_M143L_M150L_M192L_M196L,1.0,Plate 1,B1,Rank Order Global,Ensembled,False,0.0754005884275441,global_consensus_top_ranked
+66,gvpf,full,M67L_M90L_M129L_M130L_M143L_M150L_M192L_M196L,1.0,Plate 1,B1,Rational Design,Rational,False,0.0754005884275441,all_leucine
+67,gvpf,full,M67L_M90L_M129L_M130L_M143L_M150L_M192L_M196L,1.0,Plate 3,H3,esm-msa-1b UniRef+NR MSA_2 full mask,MSA,False,0.0891931321882368,esm_msa1b_t12_100M_UR50S_gvpf_uniref_nr_cov_75_1024_full_mask_marginal
+68,gvpf,full,M67L_M90L_M129L_M130L_M143L_M150L_M192L_M196L,1.0,Plate 3,H3,esm-msa-1b UniRef+NR MSA_2 single mask,MSA,True,0.0891931321882368,esm_msa1b_t12_100M_UR50S_gvpf_uniref_nr_cov_75_1024_single_mask_marginal
+69,gvpf,full,M67L_M90L_M129L_M130L_M143L_M150L_M192L_M196L,1.0,Plate 3,H3,gLM2 no mask,MLM,True,0.0891931321882368,glm2_650m_wt_marginal
+70,gvpf,full,M67L_M90L_M129L_M130L_M143L_M150L_M192L_M196L,1.0,Plate 3,H3,Rank Order Global,Ensembled,False,0.0891931321882368,global_consensus_top_ranked
+71,gvpf,full,M67L_M90L_M129L_M130L_M143L_M150L_M192L_M196L,1.0,Plate 3,H3,Rational Design,Rational,False,0.0891931321882368,all_leucine
+72,gvpf,full,M67I_M90T_M129L_M130L_M143L_M150I_M192L_M196I,1.0,Plate 2,A3,esm-msa-1b ColabFold Combined MSA_2 full mask,MSA,False,0.1017128059322921,esm_msa1b_t12_100M_UR50S_gvpf_colabfold_combined_cov_25_1024_full_mask_marginal
+73,gvpf,full,M67I_M90T_M129L_M130L_M143L_M150I_M192L_M196I,1.0,Plate 2,A3,esm-msa-1b ColabFold Combined MSA_2 single mask,MSA,False,0.1017128059322921,esm_msa1b_t12_100M_UR50S_gvpf_colabfold_combined_cov_25_1024_single_mask_marginal
+74,gvpf,full,M67I_M90T_M129L_M130L_M143L_M150I_M192L_M196I,1.0,Plate 1,D12,esm-msa-1b ColabFold Combined MSA_2 full mask,MSA,False,0.2863640904928717,esm_msa1b_t12_100M_UR50S_gvpf_colabfold_combined_cov_25_1024_full_mask_marginal
+75,gvpf,full,M67I_M90T_M129L_M130L_M143L_M150I_M192L_M196I,1.0,Plate 1,D12,esm-msa-1b ColabFold Combined MSA_2 single mask,MSA,False,0.2863640904928717,esm_msa1b_t12_100M_UR50S_gvpf_colabfold_combined_cov_25_1024_single_mask_marginal
+76,gvpf,full,M67I_M90T_M129L_M130L_M143L_M150I_M192L_M196I,1.0,Plate 3,D10,esm-msa-1b ColabFold Combined MSA_2 full mask,MSA,False,0.0893299211276204,esm_msa1b_t12_100M_UR50S_gvpf_colabfold_combined_cov_25_1024_full_mask_marginal
+77,gvpf,full,M67I_M90T_M129L_M130L_M143L_M150I_M192L_M196I,1.0,Plate 3,D10,esm-msa-1b ColabFold Combined MSA_2 single mask,MSA,False,0.0893299211276204,esm_msa1b_t12_100M_UR50S_gvpf_colabfold_combined_cov_25_1024_single_mask_marginal
+78,gvpf,full,M67A_M90L_M129V_M130A_M143L_M150P_M192K_M196E,1.0,Plate 3,A7,ProteinMPNN,Structure,True,0.0918429965358101,protein_mpnn_monomer_fold_gvpf_1mer_model_0_0001_marginal
+79,gvpf,full,M67A_M90L_M129V_M130A_M143L_M150P_M192K_M196E,1.0,Plate 2,B5,ProteinMPNN,Structure,True,0.0950272724133313,protein_mpnn_monomer_fold_gvpf_1mer_model_0_0001_marginal
+80,gvpf,full,M67A_M90L_M129V_M130A_M143L_M150P_M192K_M196E,1.0,Plate 1,E2,ProteinMPNN,Structure,True,0.2584459125922809,protein_mpnn_monomer_fold_gvpf_1mer_model_0_0001_marginal
+81,gvpf,full,M67L_M90S_M129L_M130L_M143L_M150L_M192L_M196L,1.0,Plate 3,A3,esm-msa-1b OMG MSA_2 full mask,MSA,False,0.0961414206666606,esm_msa1b_t12_100M_UR50S_gvpf_omg_cov_50_1024_full_mask_marginal
+82,gvpf,full,M67L_M90S_M129L_M130L_M143L_M150L_M192L_M196L,1.0,Plate 3,A3,esm-msa-1b OMG MSA_2 single mask,MSA,True,0.0961414206666606,esm_msa1b_t12_100M_UR50S_gvpf_omg_cov_50_1024_single_mask_marginal
+83,gvpf,full,M67L_M90S_M129L_M130L_M143L_M150L_M192L_M196L,1.0,Plate 2,E9,esm-msa-1b OMG MSA_2 full mask,MSA,False,0.0964104314960555,esm_msa1b_t12_100M_UR50S_gvpf_omg_cov_50_1024_full_mask_marginal
+84,gvpf,full,M67L_M90S_M129L_M130L_M143L_M150L_M192L_M196L,1.0,Plate 2,E9,esm-msa-1b OMG MSA_2 single mask,MSA,True,0.0964104314960555,esm_msa1b_t12_100M_UR50S_gvpf_omg_cov_50_1024_single_mask_marginal
+85,gvpf,full,M67L_M90S_M129L_M130L_M143L_M150L_M192L_M196L,1.0,Plate 1,H2,esm-msa-1b OMG MSA_2 full mask,MSA,False,0.0837509083679466,esm_msa1b_t12_100M_UR50S_gvpf_omg_cov_50_1024_full_mask_marginal
+86,gvpf,full,M67L_M90S_M129L_M130L_M143L_M150L_M192L_M196L,1.0,Plate 1,H2,esm-msa-1b OMG MSA_2 single mask,MSA,True,0.0837509083679466,esm_msa1b_t12_100M_UR50S_gvpf_omg_cov_50_1024_single_mask_marginal
+87,gvpf,Wild Type,WT,1.0,Plate 2,B8,Wild Type,Wild Type,False,0.8339546658686805,Wild Type
+88,gvpf,Wild Type,WT,1.0,Plate 4,B7,Wild Type,Wild Type,False,0.7046279071917566,Wild Type
+89,gvpf,Wild Type,WT,1.0,Plate 1,C1,Wild Type,Wild Type,False,0.8676401265510671,Wild Type
+90,gvpf,Wild Type,WT,1.0,Plate 2,C2,Wild Type,Wild Type,False,1.152522324277851,Wild Type
+91,gvpf,Wild Type,WT,1.0,Plate 3,C2,Wild Type,Wild Type,False,0.7309382425635814,Wild Type
+92,gvpf,Wild Type,WT,1.0,Plate 3,C4,Wild Type,Wild Type,False,1.1742234214638885,Wild Type
+93,gvpf,Wild Type,WT,1.0,Plate 1,E10,Wild Type,Wild Type,False,1.069132639551494,Wild Type
+94,gvpf,Wild Type,WT,1.0,Plate 4,F4,Wild Type,Wild Type,False,1.0494430872625071,Wild Type
+95,gvpf,Wild Type,WT,1.0,Plate 2,G6,Wild Type,Wild Type,False,1.0135230098534689,Wild Type
+96,gvpf,Wild Type,WT,1.0,Plate 4,G9,Wild Type,Wild Type,False,1.2459290055457366,Wild Type
+97,gvpf,Wild Type,WT,1.0,Plate 1,H5,Wild Type,Wild Type,False,1.0632272338974391,Wild Type
+98,gvpf,Wild Type,WT,1.0,Plate 3,H7,Wild Type,Wild Type,False,1.0948383359725304,Wild Type
+99,gvpf,full,M67L_M90E_M129L_M130L_M143L_M150E_M192L_M196R,1.0,Plate 1,B11,Tranception (w/o retrieval),AR,True,0.084693487937135,gvpf_uniref_nr_cov_75_1024_Tranception_Large_no_retrieval_substitutions_avg_score
+100,gvpf,full,M67L_M90E_M129L_M130L_M143L_M150E_M192L_M196R,1.0,Plate 3,B3,Tranception (w/o retrieval),AR,True,0.0790506428091173,gvpf_uniref_nr_cov_75_1024_Tranception_Large_no_retrieval_substitutions_avg_score
+101,gvpf,full,M67L_M90E_M129L_M130L_M143L_M150E_M192L_M196R,1.0,Plate 2,H5,Tranception (w/o retrieval),AR,True,0.0937281764598204,gvpf_uniref_nr_cov_75_1024_Tranception_Large_no_retrieval_substitutions_avg_score
+102,gvpf,full,M67C_M90K_M129V_M130L_M143C_M150L_M192E_M196E,1.0,Plate 1,B2,ProteinMPNN-ddG,Structure,True,0.0833906955683775,protein_mpnn_logit_difference_ddg
+103,gvpf,full,M67C_M90K_M129V_M130L_M143C_M150L_M192E_M196E,1.0,Plate 2,D4,ProteinMPNN-ddG,Structure,True,0.0792573975568165,protein_mpnn_logit_difference_ddg
+104,gvpf,full,M67C_M90K_M129V_M130L_M143C_M150L_M192E_M196E,1.0,Plate 3,E9,ProteinMPNN-ddG,Structure,True,0.0943048422513148,protein_mpnn_logit_difference_ddg
+105,gvpf,full,M67I_M90Q_M129L_M130L_M143L_M150T_M192L_M196L,1.0,Plate 1,B5,esm c no mask,MLM,False,0.0787068948167691,esmc_600m_wt_marginal
+106,gvpf,full,M67I_M90Q_M129L_M130L_M143L_M150T_M192L_M196L,1.0,Plate 2,C11,esm c no mask,MLM,False,0.1145798492546757,esmc_600m_wt_marginal
+107,gvpf,full,M67I_M90Q_M129L_M130L_M143L_M150T_M192L_M196L,1.0,Plate 3,F12,esm c no mask,MLM,False,0.0843906887517042,esmc_600m_wt_marginal
+108,gvpf,full,M67A_M90E_M129V_M130A_M143L_M150E_M192R_M196E,1.0,Plate 3,B11,LigandMPNN,Structure,False,0.084766598906839,ligand_mpnn_fold_gvpf_1mer_model_0_0001_marginal
+109,gvpf,full,M67A_M90E_M129V_M130A_M143L_M150E_M192R_M196E,1.0,Plate 2,F1,LigandMPNN,Structure,False,0.0786899153202976,ligand_mpnn_fold_gvpf_1mer_model_0_0001_marginal
+110,gvpf,full,M67A_M90E_M129V_M130A_M143L_M150E_M192R_M196E,1.0,Plate 1,G10,LigandMPNN,Structure,False,0.0868539874992243,ligand_mpnn_fold_gvpf_1mer_model_0_0001_marginal
+111,gvpf,full,M67L_M90L_M129L_M130L_M143L_M150I_M192I_M196I,1.0,Plate 2,C10,esm-msa-1b ColabFold UniRef MSA full mask,MSA,False,0.0837966759150473,esm_msa1b_t12_100M_UR50S_gvpf_colabfold_uniref_full_mask_marginal
+112,gvpf,full,M67L_M90L_M129L_M130L_M143L_M150I_M192I_M196I,1.0,Plate 2,C10,esm-msa-1b ColabFold UniRef MSA single mask,MSA,False,0.0837966759150473,esm_msa1b_t12_100M_UR50S_gvpf_colabfold_uniref_single_mask_marginal
+113,gvpf,full,M67L_M90L_M129L_M130L_M143L_M150I_M192I_M196I,1.0,Plate 1,E3,esm-msa-1b ColabFold UniRef MSA full mask,MSA,False,0.2946065648001221,esm_msa1b_t12_100M_UR50S_gvpf_colabfold_uniref_full_mask_marginal
+114,gvpf,full,M67L_M90L_M129L_M130L_M143L_M150I_M192I_M196I,1.0,Plate 1,E3,esm-msa-1b ColabFold UniRef MSA single mask,MSA,False,0.2946065648001221,esm_msa1b_t12_100M_UR50S_gvpf_colabfold_uniref_single_mask_marginal
+115,gvpf,full,M67L_M90L_M129L_M130L_M143L_M150I_M192I_M196I,1.0,Plate 3,E1,esm-msa-1b ColabFold UniRef MSA full mask,MSA,False,0.0883155621458908,esm_msa1b_t12_100M_UR50S_gvpf_colabfold_uniref_full_mask_marginal
+116,gvpf,full,M67L_M90L_M129L_M130L_M143L_M150I_M192I_M196I,1.0,Plate 3,E1,esm-msa-1b ColabFold UniRef MSA single mask,MSA,False,0.0883155621458908,esm_msa1b_t12_100M_UR50S_gvpf_colabfold_uniref_single_mask_marginal
+117,gvpf,full,M67L_M90L_M129V_M130L_M143L_M150L_M192L_M196L,1.0,Plate 1,D8,Mean,Ensembled,False,0.3204863086913331,statistic_mean
+118,gvpf,full,M67L_M90L_M129V_M130L_M143L_M150L_M192L_M196L,1.0,Plate 2,H9,Mean,Ensembled,False,0.0952749123890638,statistic_mean
+119,gvpf,full,M67L_M90L_M129V_M130L_M143L_M150L_M192L_M196L,1.0,Plate 3,H5,Mean,Ensembled,False,0.0864795033278317,statistic_mean
+120,gvpf,full,M67I_M90E_M129L_M130L_M143L_M150T_M192L_M196L,1.0,Plate 2,E2,esm c single mask,MLM,True,0.086914753868068,esmc_600m_single_mask_marginal
+121,gvpf,full,M67I_M90E_M129L_M130L_M143L_M150T_M192L_M196L,1.0,Plate 1,E5,esm c single mask,MLM,True,0.0634648953862044,esmc_600m_single_mask_marginal
+122,gvpf,full,M67I_M90E_M129L_M130L_M143L_M150T_M192L_M196L,1.0,Plate 3,F5,esm c single mask,MLM,True,0.0829080642468332,esmc_600m_single_mask_marginal
+123,gvpf,full,M67A_M90K_M129V_M130L_M143Q_M150P_M192E_M196E,1.0,Plate 3,E4,ProteinMPNN logit difference,Structure,False,0.0766436402211654,protein_mpnn_logit_difference
+124,gvpf,full,M67A_M90K_M129V_M130L_M143Q_M150P_M192E_M196E,1.0,Plate 2,G5,ProteinMPNN logit difference,Structure,False,0.08057018325075,protein_mpnn_logit_difference
+125,gvpf,full,M67A_M90K_M129V_M130L_M143Q_M150P_M192E_M196E,1.0,Plate 1,H1,ProteinMPNN logit difference,Structure,False,0.0938468475674516,protein_mpnn_logit_difference
+126,gvpf,full,M67I_M90I_M129A_M130L_M143F_M150L_M192L_M196L,,,,LCB (Bandit),Ensembled,False,,statistic_lcb_bandit
+127,gvpf,full,M67I_M90L_M129A_M130W_M143Y_M150E_M192L_M196Q,,,,Rosetta cartesian_ddG,Structure,True,,neg_ddg
+128,gvpf,full,M67I_M90L_M129V_M130L_M143L_M150L_M192L_M196L,,,,Rank Order Position,Ensembled,False,,consensus_top_ranked
+129,gvpf,full,M67I_M90L_M129V_M130L_M143L_M150L_M192L_M196L,,,,LCB (CI),Ensembled,False,,statistic_lcb_ci
+130,gvpf,full,M67L_M90A_M129V_M130V_M143L_M150E_M192W_M196E,,,,UCB (Bandit),Ensembled,False,,statistic_ucb_bandit
+131,gvpf,full,M67L_M90L_M129V_M130L_M143L_M150L_M192L_M196E,,,,UCB (CI),Ensembled,False,,statistic_ucb_ci
+132,gvpf,full,M67L_M90R_M129I_M130L_M143L_M150Y_M192L_M196D,,,,Tranception ColabFold Combined MSA,MSA + AR,False,,gvpf_colabfold_combined_Tranception_Large_retrieval_0.6_substitutions_avg_score
+133,gvpf,full,M67L_M90R_M129I_M130L_M143L_M150Y_M192L_M196D,,,,Tranception ColabFold Combined MSA_2,MSA + AR,False,,gvpf_colabfold_combined_cov_25_1024_Tranception_Large_retrieval_0.6_substitutions_avg_score
+134,gvpf,full,M67L_M90R_M129I_M130L_M143L_M150Y_M192L_M196L,,,,Tranception ColabFold MGnify MSA,MSA + AR,False,,gvpf_colabfold_mgnify_Tranception_Large_retrieval_0.6_substitutions_avg_score_x
+135,gvpf,full,M67L_M90R_M129L_M130L_M143L_M150L_M192L_M196L,,,,Tranception UniRef+NR MSA_2,MSA + AR,False,,gvpf_uniref_nr_cov_75_1024_Tranception_Large_retrieval_0.6_substitutions_avg_score
+136,gvpf,full,M67L_M90R_M129L_M130L_M143L_M150R_M192L_M196L,,,,Tranception UniRef+NR MSA,MSA + AR,True,,gvpf_uniref_nr_Tranception_Large_retrieval_0.6_substitutions_avg_score
+137,gvpf,full,M67L_M90R_M129L_M130L_M143L_M150R_M192L_M196L,,,,Tranception OMG MSA_2,MSA + AR,False,,gvpf_omg_cov_50_1024_Tranception_Large_retrieval_0.6_substitutions_avg_score
+138,gvpf,full,M67L_M90R_M129L_M130L_M143L_M150Y_M192L_M196D,,,,Tranception ColabFold UniRef MSA,MSA + AR,False,,gvpf_colabfold_uniref_Tranception_Large_retrieval_0.6_substitutions_avg_score_x
+139,gvpf,full,M67L_M90V_M129L_M130L_M143L_M150R_M192L_M196L,,,,Tranception OMG MSA,MSA + AR,True,,gvpf_omg_Tranception_Large_retrieval_0.6_substitutions_avg_score
